@@ -34,7 +34,8 @@ $articles = file_exists($file) ? file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_E
         <p><?= nl2br(htmlspecialchars($content)) ?></p>
     </div>
 <?php endforeach; 
-echo "Venez sur ma paqe"
+echo "Venez sur ma paqe";
+echo "Mes articles";
 ?>
 
 </body>
