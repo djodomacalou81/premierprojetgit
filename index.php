@@ -33,7 +33,9 @@ $articles = file_exists($file) ? file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_E
         <h2><?= htmlspecialchars($title) ?></h2>
         <p><?= nl2br(htmlspecialchars($content)) ?></p>
     </div>
-<?php endforeach; ?>
+<?php endforeach; 
+echo "Venez sur ma paqe"
+?>
 
 </body>
 </html>
