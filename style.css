@@ -1,0 +1,13 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.post {
+    background: white;
+    margin: 20px auto;
+    padding: 15px;
+    width: 400px;
+    border-radius: 5px;
+}
